@@ -11,7 +11,7 @@ Hunt, ride, make fire, treat wounds, and keep the tiger away from both of you. S
 | | File | Needs |
 |---|---|---|
 | **Mac** | [TheLastFrontier-macOS.dmg](https://github.com/mohakamran/the-last-frontier/releases/latest/download/TheLastFrontier-macOS.dmg) (143 MB) | macOS 13.3 or newer, Apple silicon or Intel |
-| **Windows** | [TheLastFrontier-Windows.zip](https://github.com/mohakamran/the-last-frontier/releases/latest/download/TheLastFrontier-Windows.zip) (166 MB) | Windows 10 or 11, 64 bit |
+| **Windows** | [TheLastFrontier-Windows.zip](https://github.com/mohakamran/the-last-frontier/releases/latest/download/TheLastFrontier-Windows.zip) (167 MB) | Windows 10 or 11, 64 bit |
 
 The [download page](https://mohakamran.github.io/the-last-frontier/download.html) shows how to install it, and [how to play](https://mohakamran.github.io/the-last-frontier/how-to-play.html) takes you through the first day.
 
