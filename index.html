@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Frontier</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="One hunter. One horse. Something in the dark. A free survival game for Mac and Windows.">
+<meta property="og:title" content="The Last Frontier">
+<meta property="og:description" content="One hunter. One horse. Something in the dark. A free survival game for Mac and Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mohakamran.github.io/the-last-frontier/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b120e">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" as="font" type="font/ttf" href="AlegreyaSans-Medium.ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to the page</a>
+<nav class="bar" aria-label="Main">
+ <a class="mark" href="index.html"><img src="img/icon.png" width="36" height="36" alt="">The Last Frontier</a>
+ <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+ <div class="links" id="links"><a href="how-to-play.html">How to play</a><a href="story.html">Story</a><a href="controls.html">Controls</a><a href="about.html">About</a><a class="go" href="download.html">Download</a></div>
+</nav>
+<main id="main">
+<header class="hero">
+ <video class="loop" autoplay muted loop playsinline poster="img/poster.webp" aria-hidden="true"><source src="video/loop-tall.mp4" type="video/mp4" media="(orientation:portrait)"><source src="video/loop.mp4" type="video/mp4"></video>
+ <canvas class="embers" aria-hidden="true"></canvas>
+ <div class="in">
+  <h1><span>The Last</span> Frontier</h1>
+  <p class="say" data-lines="The storm took his people.|The jungle wants the rest.|Something is following his horse.|Keep them both alive.">Keep them both alive.</p>
+  <div class="get">
+   <a class="b" data-os="mac" href="https://github.com/mohakamran/the-last-frontier/releases/latest/download/TheLastFrontier-macOS.zip"><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.960-1.040-2.040.027-3.910 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.090 1.013 1.454 2.208 3.090 3.792 3.039 1.520-.065 2.090-.987 3.935-.987 1.831 0 2.350.987 3.960.948 1.637-.026 2.676-1.480 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.220-4.857-.026-3.040 2.480-4.494 2.597-4.559-1.429-2.090-3.623-2.324-4.390-2.376-2-.156-3.675 1.090-4.610 1.090zM15.530 3.830c.843-1.012 1.400-2.427 1.245-3.830-1.207.052-2.662.805-3.532 1.818-.780.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>Download for Mac<small>Apple silicon or Intel, 170 MB</small></span></a>
+   <a class="b" data-os="win" href="https://github.com/mohakamran/the-last-frontier/releases/latest/download/TheLastFrontier-Windows.zip"><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.500l7.700-1.100v7.200H3zM11.700 4.300L21 3v8.600h-9.300zM3 12.500h7.700v7.200L3 18.600zM11.700 12.500H21V21l-9.300-1.300z"/></svg><span>Download for Windows<small>Intel or AMD, 64 bit, 166 MB</small></span></a>
+  </div>
+  <a class="play" href="#film" data-trailer><span aria-hidden="true"></span>Watch the trailer<small>1:01</small></a>
+ </div>
+</header>
+
+<section class="film" id="film" aria-label="Trailer">
+ <video controls preload="none" playsinline poster="img/trailer.webp"><source src="video/trailer.mp4" type="video/mp4"></video>
+ <button class="start"><span class="b">Play the trailer</span></button>
+</section>
+
+<section class="told">
+ <div class="in">
+  <p data-type>The storm came at night. The river rose, the hillside gave way, and by morning the camp was gone, and with it everyone he knew.</p>
+  <p data-type>One man is left, barefoot and hurt. Somewhere by the river stands his horse, frightened but alive.</p>
+  <p data-type class="strong">They are not alone.</p>
+ </div>
+</section>
+
+<section class="torch">
+ <img src="img/w-eyes.webp" width="2000" height="840" alt="A tiger, close, in the last light" loading=lazy>
+ <div class="dark" aria-hidden="true"></div>
+ <div class="in rise"><h2>It saw you first</h2><p>By day it rests. In the dark it stalks, and it goes for the horse. Face it and it hesitates. Turn your back and it comes.</p></div>
+</section>
+
+<section class="wide right">
+ <img src="img/w-horse.webp" width="2000" height="840" alt="The horse rears up as the tiger attacks it" loading=lazy>
+ <div class="in rise"><h2>A horse with a will of its own</h2><p>It grazes, drinks, watches you and knows fear. Feed it, treat its wounds, earn its trust. Then it comes when you whistle, and carries you at a gallop.</p></div>
+</section>
+<section class="wide">
+ <img src="img/w-lion.webp" style="object-position:76% 50%" width="2000" height="840" alt="A lion with a dark mane walks out of the old village, a lioness behind him" loading=lazy>
+ <div class="in rise"><h2>They never come alone</h2><p>By day the pride rests, and growls when you come too near. After dark it creeps up from every side. One lion charges while the others wait. Light a torch.</p></div>
+</section>
+<section class="wide right">
+ <img src="img/w-elephant.webp" width="2000" height="840" alt="An elephant spreads its ears between the trees" loading=lazy>
+ <div class="in rise"><h2>You are not the strongest thing here</h2><p>Elephants, buffalo, a leopard, lions, cobras, boars and crocodiles share this valley. They attack once they notice you. Some warn you first. Deer, hares and jungle hens only run. You will need them.</p></div>
+</section>
+<section class="wide face">
+ <img src="img/w-face.webp" width="2000" height="840" alt="The hunter at full draw, his eyes on his prey" loading=lazy>
+ <div class="in rise"><h2>One arrow. One breath.</h2><p>Knife, axe, spear and bow, made by hand from stone, wood, fibre and hide. Hunt, butcher, roast. Animals see you, hear you and run.</p></div>
+</section>
+
+<section class="band leaf">
+ <div class="in">
+  <h2 class="rise">Seven missions. Each harder than the last.</h2>
+  <p class="lead rise">Up the river, through the gorge, to the village of the ancestors and over the last pass. Every mission brings more animals, stronger ones and wilder weather, and some take several days: make camp, last the night, go on at first light. Four endings wait, and what you did decides which.</p>
+  <div class="shots">
+   <figure class="big rise"><img src="img/fire.webp" width="1600" height="900" alt="The hunter beside a camp fire at night" loading=lazy><figcaption>Nights you live through</figcaption></figure>
+   <figure class="big rise"><img src="img/storm.webp" width="1600" height="900" alt="A ride through heavy rain" loading=lazy><figcaption>Storms that chill him and drown his fire</figcaption></figure>
+   <figure class="rise"><img src="img/village.webp" width="1600" height="900" alt="The village of the ancestors" loading=lazy><figcaption>A village somebody left</figcaption></figure>
+   <figure class="rise"><img src="img/torch.webp" width="1600" height="900" alt="He holds up a burning torch in the dark forest" loading=lazy><figcaption>A torch, for the dark between two camps</figcaption></figure>
+   <figure class="rise"><img src="img/victory.webp" width="1600" height="900" alt="He cheers on the pass, his horse beside him" loading=lazy><figcaption>And the pass, if you make it</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band made">
+ <div class="in">
+  <h2 class="rise">Built for the love of it</h2>
+  <p class="lead rise">Written from the ground up, and worked on until it felt alive.</p>
+  <ul>
+   <li class="rise"><h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.500c2.800 0 5 2.800 5 5.200 0 1.800-1.300 2.500-2.700 2.200-1.600-.4-3-.4-4.600 0C8.300 20.200 7 19.500 7 17.700c0-2.400 2.200-5.200 5-5.200z"/><ellipse cx="5" cy="11.500" rx="1.700" ry="2.300"/><ellipse cx="9.200" cy="6.700" rx="1.800" ry="2.600"/><ellipse cx="14.800" cy="6.700" rx="1.800" ry="2.600"/><ellipse cx="19" cy="11.500" rx="1.700" ry="2.300"/></svg>The tiger's face</h3><p>The first one was not a tiger yet. Its head was made again from the skull outwards, until it looked back.</p></li>
+   <li class="rise"><h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3c9 1.500 13.500 6 15 15"/><path d="M6 3l15 15"/><path d="M3 21L16.500 7.500M16.500 7.500h-4M16.500 7.500v4M3 21l1-4M3 21l4-1"/></svg>The archer's arm</h3><p>The string goes to the jaw, the elbow behind the arrow, the chest turns. A bow is drawn that way, so he draws it that way.</p></li>
+   <li class="rise"><h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-6M12 15C6.500 14 5 10 5.500 3M12 15c5.500-1 7-5 6.500-12M6 9.500L2.800 7M7.500 12.300l1.700-5M18 9.500L21.200 7M16.500 12.300l-1.700-5"/></svg>The way they fall</h3><p>A slain animal sinks to the ground beneath it, flat or steep. Come back days later and it still lies where it fell.</p></li>
+   <li class="rise"><h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C6 16 3 12.800 3 9a4.600 4.600 0 0 1 9-1.500A4.600 4.600 0 0 1 21 9c0 3.800-3 7-9 11.500z"/><path d="M6 12h3l1.500-2.500 2.500 5 1.500-2.500H18"/></svg>The heartbeat</h3><p>When his life runs low, you hear his heart. It is the last warning you get.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="wide end">
+ <img src="img/evening.webp" width="2000" height="840" alt="Evening light over the jungle and the mountains" loading=lazy>
+ <canvas class="embers" aria-hidden="true"></canvas>
+ <div class="in rise"><h2>Will you see morning?</h2><p>The story ends. The hunts do not. Each is harder than the last, for points and rank, from Survivor to Legend of the last frontier. Or play Hardcore: one life.</p>
+ <div class="get">
+   <a class="b" data-os="mac" href="https://github.com/mohakamran/the-last-frontier/releases/latest/download/TheLastFrontier-macOS.zip"><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.960-1.040-2.040.027-3.910 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.090 1.013 1.454 2.208 3.090 3.792 3.039 1.520-.065 2.090-.987 3.935-.987 1.831 0 2.350.987 3.960.948 1.637-.026 2.676-1.480 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.220-4.857-.026-3.040 2.480-4.494 2.597-4.559-1.429-2.090-3.623-2.324-4.390-2.376-2-.156-3.675 1.090-4.610 1.090zM15.530 3.830c.843-1.012 1.400-2.427 1.245-3.830-1.207.052-2.662.805-3.532 1.818-.780.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>Download for Mac<small>Apple silicon or Intel, 170 MB</small></span></a>
+   <a class="b" data-os="win" href="https://github.com/mohakamran/the-last-frontier/releases/latest/download/TheLastFrontier-Windows.zip"><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.500l7.700-1.100v7.200H3zM11.700 4.300L21 3v8.600h-9.300zM3 12.500h7.700v7.200L3 18.600zM11.700 12.500H21V21l-9.300-1.300z"/></svg><span>Download for Windows<small>Intel or AMD, 64 bit, 166 MB</small></span></a>
+ </div><p class="fine">Free. No account, no internet needed to play. <a href="how-to-play.html">How to play</a></p></div>
+</section>
+</main>
+<footer class="band">
+ <div class="in">
+  <div class="foot"><p><strong>The Last Frontier</strong><br>A game by Muhammad Kamran</p>
+  <p class="flinks"><a href="how-to-play.html">How to play</a><a href="story.html">Story</a><a href="controls.html">Controls</a><a href="about.html">About</a><a href="download.html">Download</a></p></div>
+  <p class="fineprint">Every picture and the trailer were recorded in the game. Songs of the musician wren: Mathevon N, Aubin T, Vielliard J, da Silva M, Sebe F, Boscolo D (2008), PLoS ONE 3(2): e1580, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, trimmed and filtered. Letters: Alegreya Sans, <a href="OFL.txt">SIL Open Font License</a>.</p>
+ </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
